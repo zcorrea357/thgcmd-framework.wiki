@@ -1,7 +1,7 @@
 #### thgcmd Wiki Pages
 ----
 * [[Home]] Welcome to thgcmd!
-* Metasploit[[Using thgcmd]] A collection of useful links for penetration testers.
+* thgcmd[[Using thgcmd]] A collection of useful links for penetration testers.
 * [[Setting Up a thgcmd Development Environment]] From `apt-get install` to `git push`.
 * [CONTRIBUTING.md](https://github.com/darkcode357/thgcmd-framework/blob/master/CONTRIBUTING.md) What should your contributions look like?
 * [[Landing Pull Requests]] Working with other people's contributions.
