@@ -57,9 +57,9 @@ git config --global github.user "$GITHUB_USERNAME"
 
 
 
-## Install Gems
+## Install python libs
 
-Before you run thgcmd, you will need to update the gems (Ruby libraries) that thgcmd depends on:
+Before you run thgcmd, you will need to update the python libs that thgcmd depends on:
 
 ```
 cd ~/thgcmd-framework/
@@ -166,7 +166,6 @@ Finally, we welcome your feedback on this guide, so feel free to reach out to  o
 [signing-howto]:https://github.com/darkcode357/thgcmd-framework/wiki/Committer-Keys#signing-howto
 
 [git aliases]:https://git-scm.com/book/en/v2/Git-Basics-Git-Aliases
-[rspec]:https://www.rubyguides.com/2018/07/rspec-tutorial/
 [wiki-documentation]:https://github.com/darkcode357/thgcmd-framework/wiki#thgcmd-development
 [howto-PR]:https://help.github.com/articles/about-pull-requests/
 [new issue]:https://github.com/darkcode357/thgcmd-framework/issues/new
