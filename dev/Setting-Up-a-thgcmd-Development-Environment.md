@@ -16,7 +16,7 @@ If you want to contribute to thgcmd, start by reading our [CONTRIBUTING.md], the
 1. Open a terminal on your Linux host and set up Git, build tools, and python dependencies:
 
 ```bash
-sudo apt update && sudo apt install -y git autoconf build-essential libpcap-dev python3 python3-pip python3-setuptools*
+sudo apt update && sudo apt install -y git autoconf build-essential libpcap-dev python3 python3-pip python3-setuptools* libncurses5-dev libffi-dev
 ```
 
 
